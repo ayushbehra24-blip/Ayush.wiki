@@ -17,6 +17,7 @@ Infrastructure expansion and urbanization projects
 Technological advancements in coke oven efficiency
 Waste heat recovery and sustainability initiatives
 Growing demand for premium-grade metallurgical coke
+
 📂 Segmentation
 By Type
 Blast Furnace Coke
@@ -38,6 +39,7 @@ Europe
 North America
 South America
 Middle East & Africa
+
 🏭 Key Players
 ArcelorMittal
 Nippon Steel Corporation
@@ -51,9 +53,8 @@ Baosteel Group
 Shanxi Coking Coal Group
 Gujarat NRE Coke
 Haldia Coke
-📄 Full Report
 
-https://www.24chemicalresearch.com/reports/297457/global-metallurgical-coke-forecast-market-2025-2032-415
+📄 Full Report: https://www.24chemicalresearch.com/reports/297457/global-metallurgical-coke-forecast-market-2025-2032-415
 
 📞 About 24chemicalresearch
 
