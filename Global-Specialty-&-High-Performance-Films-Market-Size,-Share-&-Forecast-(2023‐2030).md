@@ -1,5 +1,3 @@
-5. GitHub Format PR
-
 # Specialty & High Performance Films Market Research Report
 
 ## 📊 Market Overview
