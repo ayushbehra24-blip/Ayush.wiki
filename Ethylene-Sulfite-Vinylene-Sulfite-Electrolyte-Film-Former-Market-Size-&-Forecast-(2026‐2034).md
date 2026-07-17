@@ -1,5 +1,4 @@
-# Ethylene Sulfite Vinylene Sulfite Electrolyte Film Former Market Report (2026-2034)
-
+# Ethylene Sulfite Vinylene Sulfite Electrolyte Film Former Market Report 
 ## 📊 Market Overview
 
 - **Market Size (2025):** USD 312.4 Million
