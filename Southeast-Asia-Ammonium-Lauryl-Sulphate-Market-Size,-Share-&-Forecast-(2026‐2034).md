@@ -1,4 +1,4 @@
-# Southeast Asia Ammonium Lauryl Sulphate Market Report (2025-2032)
+# Southeast Asia Ammonium Lauryl Sulphate Market Report 
 
 ## 📊 Market Overview
 
