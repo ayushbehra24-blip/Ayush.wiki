@@ -1,4 +1,4 @@
-# Smart Agrochemicals Market to Reach USD 6,500 Million by 2034 | 24chemicalresearch
+# Smart Agrochemicals Market to Reach USD 6,500 Million by 2034 
 
 ## Market Overview
 
