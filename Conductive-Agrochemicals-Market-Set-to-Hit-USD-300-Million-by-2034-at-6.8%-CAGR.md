@@ -1,4 +1,4 @@
-# Conductive Agrochemicals Market to Reach USD 300 Million by 2034 at 6.8% CAGR
+# Conductive Agrochemicals Market 2026
 
 ## Market Overview
 
