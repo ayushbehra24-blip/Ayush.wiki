@@ -1,4 +1,4 @@
-# Photosensitive Dye Market – GitHub Format
+# Photosensitive Dye Market 
 
 ## Market Overview
 
