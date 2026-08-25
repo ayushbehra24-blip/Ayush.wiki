@@ -1,45 +1,48 @@
-# Global Cold Pressed Sesame Oil Market
+# Global Rare Earth Trichromatic Phosphor Market
 
 ## 📊 Market Overview
 
-The global **Cold Pressed Sesame Oil Market** was valued at **USD 755 Million in 2025** and is projected to reach **USD 1,250 Million by 2034**, expanding at a **CAGR of 6.0%** during the 2026–2034 forecast period.
+The global **Rare Earth Trichromatic Phosphor Market** was valued at **USD 798.4 Million in 2025** and is projected to reach **USD 1,215.7 Million by 2034**, expanding at a **CAGR of 4.7%** during the 2026–2034 forecast period.
 
-The market is expanding due to increasing consumer demand for clean-label and minimally processed oils, rising health awareness, growing adoption of sesame oil in culinary applications, premium product positioning, and expanding digital commerce.
+The market is expanding due to the global transition toward energy-efficient LED lighting, increasing demand for high-luminosity and high-definition displays, automotive instrument clusters, and ongoing R&D focused on improving thermal stability and phosphor efficiency.
 
 ## 📥 Sample Report
 
-[Download Free Sample Report](https://www.24chemicalresearch.com/download-sample/278715/cold-pressed-sesame-oil-market)
+[Download Free Sample Report](https://www.24chemicalresearch.com/download-sample/304502/rare-earth-trichromatic-phosphor-market)
 
 ## 📈 Key Drivers
 
-- Growing consumer preference for clean-label and minimally processed oils.
-- Rising awareness of the nutritional and antioxidant properties of sesame oil.
-- Increasing demand for functional and value-added food ingredients.
-- Growing premium positioning of cold pressed sesame oil.
-- Expanding applications across food, personal care, and supplements.
-- Increasing adoption of organic and sustainably sourced products.
-- Growth of digital commerce and direct-to-consumer distribution.
-- Rising demand for traceable and certified specialty oils.
-- Increasing culinary adoption across global markets.
-- Growing consumer interest in natural and plant-based products.
+- Global transition toward energy-efficient LED lighting.
+- Increasing demand for high-definition and high-luminosity displays.
+- Growing adoption of LED backlighting in televisions and monitors.
+- Increasing demand for automotive instrument clusters and infotainment displays.
+- Stricter environmental and energy-efficiency regulations.
+- Growing shift toward eco-friendly lighting technologies.
+- Increasing demand for high color rendering and spectral precision.
+- R&D focused on improving thermal stability and luminous efficiency.
+- Development of rare-earth substitution technologies.
+- Emerging applications in V2X displays, signage, and virtual-reality devices.
 
 ## 📂 Segmentation
 
 ### By Product Type
 
-- Organic
-- Conventional
+- Red Powder
+- Green Powder
+- Blue Powder
+- Others
 
-**Organic** is the leading product type segment, supported by growing consumer demand for products certified free from synthetic additives and increased interest in traceability and sustainable cultivation.
+**Red Powder** is identified as the leading product type, supporting high color rendering and warm white light in commercial and residential lighting.
 
 ### By Application
 
-- Food
-- Personal Care
-- Lamp
+- Energy-saving Lamps
+- Straight Tubes
+- Loop Tubes
+- Cold Cathodes
 - Others
 
-**Food** is the dominant application segment, driven by the oil's nutty flavor profile, high smoke point, and recognized health benefits.
+**Energy-saving Lamps** remain the dominant application, driven by regulatory mandates and the global emphasis on energy efficiency.
 
 ### By Region
 
@@ -48,26 +51,26 @@ The market is expanding due to increasing consumer demand for clean-label and mi
 - Europe
 - Rest of the World
 
-**Asia-Pacific** remains the leading regional market, supported by deep-rooted culinary traditions, established sesame oil supply chains, and strong production and consumption networks.
+**Asia-Pacific** remains the leading regional market, supported by China's rare-earth mining and refining capabilities and strong R&D ecosystems in Japan and South Korea.
 
-North America represents a growing market, supported by increasing consumer interest in unrefined oils, wellness products, organic foods, and specialty culinary ingredients.
+North America represents an important market for advanced lighting networks, IoT-enabled fixtures, and high-performance low-energy lighting components.
 
 ## 🏭 Key Players
 
-- CHEE SENG OIL FACTORY
-- MUKUND OIL MILLS
-- Vee Green Organic Life Care
-- CARE Naturkost
-- Sanathana Foods
-- FreshMill Oils
-- Proteco Oils
-- THARAM ORGANIC
+- NICHIA Corporation
+- Intematix
+- Nemoto Lumi-Materials
+- China Rare Earth Holdings
+- KanHoo Industrial
+- Guangzhou Zhujiang Optonix New Material
+- Grirem Advanced Materials
+- Hoya Corporation
 
-CHEE SENG OIL FACTORY and MUKUND OIL MILLS together account for roughly 18% of global output, while niche players differentiate through certification, sustainability, and traceability initiatives.
+**NICHIA Corporation** leads the competitive landscape with approximately 20% market share, while Intematix, Nemoto Lumi-Materials, and Chinese manufacturers continue expanding their market presence.
 
 ## 📄 Full Report
 
-[View Complete Market Report](https://www.24chemicalresearch.com/reports/278715/cold-pressed-sesame-oil-market)
+[View Complete Market Report](https://www.24chemicalresearch.com/reports/304502/rare-earth-trichromatic-phosphor-market)
 
 ## 📞 About 24chemicalresearch
 
